@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CIN & LLPIN Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>CIN & LLPIN Checker</h1>
+    <p class="subtitle">Check and validate Indian Corporate & LLP Identification Numbers.</p>
+
+    <div class="input-group">
+      <input
+        type="text"
+        id="idInput"
+        placeholder="Enter CIN (21 chars) or LLPIN (e.g. AAA-1234)"
+        autocomplete="off"
+      />
+      <button id="checkBtn">Validate</button>
+    </div>
+
+    <div id="result" class="result hidden"></div>
+
+    <div class="examples">
+      <p>Try examples:</p>
+      <button class="chip" data-value="L17110MH1973PLC019786">Sample CIN</button>
+      <button class="chip" data-value="AAA-1234">Sample LLPIN</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
